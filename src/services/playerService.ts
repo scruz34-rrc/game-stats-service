@@ -35,7 +35,7 @@ export const getAllPlayers = (): Player[] => {
     return players;
 };
 
-export const getPlayerByID = (id: number): Player | null => {
+export const getPlayerById = (id: number): Player | null => {
     const player = players.find(p => p.id === id);
     if (player) {
         return player;
@@ -58,7 +58,7 @@ export const calculateRating = (player: Player): number => {
 };
 
 export const getPlayerRating = (id: number): PerformanceRating | null => {
-    const player = getPlayerByID(id);
+    const player = getPlayerById(id);
 
     if (!player) {
         return null;
